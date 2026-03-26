@@ -1,0 +1,25 @@
+/* Apply box-sizing to all elements including pseudo-elements for consistent sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Reset default margins and padding for all elements */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove default underline decoration from links */
+a {
+  text-decoration: none;
+}
+
+/* Make images and media responsive by constraining to max-width */
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
